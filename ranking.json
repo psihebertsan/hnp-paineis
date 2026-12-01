@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-11-30T04:03:40.000Z",
- "atualizacao_texto": "30 de novembro de 2026",
+ "atualizado_em": "2026-12-01T04:05:00.000Z",
+ "atualizacao_texto": "1 de dezembro de 2026",
  "meta": 17,
  "ciclo_numero": 2,
  "hiato": false,
- "dia_do_ciclo": 6,
+ "dia_do_ciclo": 7,
  "ciclo_inicio": "2026-11-25",
- "contagem_ate": "2026-11-29",
+ "contagem_ate": "2026-11-30",
  "ranking": [
   {
    "posicao": 1,
    "nome": "Luíza",
-   "pontos": 5,
+   "pontos": 6,
    "status": "Disputando",
-   "experiencia": "Mag'o ⭐, Iniciante",
+   "experiencia": "Mag'o ⭐, Aprendiz",
    "acumulados_28d": 141,
    "feitos": [
     {
@@ -35,12 +35,51 @@
     {
      "data": "2026-11-29",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
   },
   {
    "posicao": 2,
+   "nome": "Lisiane",
+   "pontos": 6,
+   "status": "Disputando",
+   "experiencia": "Mag'o ⭐, Iniciante",
+   "acumulados_28d": 139,
+   "feitos": [
+    {
+     "data": "2026-11-25",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-26",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-27",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-28",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-29",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "whatsapp"
+    }
+   ],
+   "feitos_completos": true
+  },
+  {
+   "posicao": 3,
    "nome": "Ana, AL",
    "pontos": 4,
    "status": "Disputando",
@@ -67,7 +106,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 3,
+   "posicao": 4,
    "nome": "Ana Morais",
    "pontos": 4,
    "status": "Disputando",
@@ -94,32 +133,9 @@
    "feitos_completos": true
   },
   {
-   "posicao": 4,
-   "nome": "Lisiane",
-   "pontos": 3,
-   "status": "Disputando",
-   "experiencia": "Mag'o ⭐, Iniciante",
-   "acumulados_28d": 139,
-   "feitos": [
-    {
-     "data": "2026-11-25",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-26",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "whatsapp"
-    }
-   ],
-   "feitos_completos": true
-  },
-  {
    "posicao": 5,
    "nome": "Ciro Gontijo",
-   "pontos": 3,
+   "pontos": 4,
    "status": "Disputando",
    "experiencia": "Iniciante",
    "acumulados_28d": 0,
@@ -135,12 +151,70 @@
     {
      "data": "2026-11-28",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
   },
   {
    "posicao": 6,
+   "nome": "Mariana Farias",
+   "pontos": 4,
+   "status": "Disputando",
+   "experiencia": "Mag'o ⭐⭐⭐⭐⭐, Iniciante",
+   "acumulados_28d": 416,
+   "feitos": [
+    {
+     "data": "2026-11-25",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-11-27",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-11-29",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "discord"
+    }
+   ],
+   "feitos_completos": true
+  },
+  {
+   "posicao": 7,
+   "nome": "Júlia E",
+   "pontos": 4,
+   "status": "Disputando",
+   "experiencia": "Mag'o, Herói",
+   "acumulados_28d": 81,
+   "feitos": [
+    {
+     "data": "2026-11-26",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-28",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-29",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "whatsapp"
+    }
+   ],
+   "feitos_completos": true
+  },
+  {
+   "posicao": 8,
    "nome": "Patrícia Madeira",
    "pontos": 3,
    "status": "Disputando",
@@ -163,68 +237,35 @@
    "feitos_completos": true
   },
   {
-   "posicao": 7,
-   "nome": "Mariana Farias",
+   "posicao": 9,
+   "nome": "Luiz Gustavo",
    "pontos": 3,
    "status": "Disputando",
-   "experiencia": "Mag'o ⭐⭐⭐⭐, Soberano",
-   "acumulados_28d": 416,
+   "experiencia": "Herói",
+   "acumulados_28d": 15,
    "feitos": [
     {
      "data": "2026-11-25",
-     "fonte": "discord"
+     "fonte": "whatsapp"
     },
     {
      "data": "2026-11-27",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "discord"
-    }
-   ],
-   "feitos_completos": true
-  },
-  {
-   "posicao": 8,
-   "nome": "Júlia E",
-   "pontos": 3,
-   "status": "Disputando",
-   "experiencia": "Mag'o, Herói",
-   "acumulados_28d": 81,
-   "feitos": [
-    {
-     "data": "2026-11-26",
      "fonte": "whatsapp"
     },
     {
      "data": "2026-11-28",
      "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
   },
   {
-   "posicao": 9,
+   "posicao": 10,
    "nome": "Amanda Ribeiro",
    "pontos": 0,
    "status": "Assistindo",
    "experiencia": "Mag'o ⭐⭐⭐, Herói",
    "acumulados_28d": 298,
-   "feitos": [],
-   "feitos_completos": true
-  },
-  {
-   "posicao": 10,
-   "nome": "Luiz Gustavo",
-   "pontos": 0,
-   "status": "Disputando",
-   "experiencia": "Herói",
-   "acumulados_28d": 15,
    "feitos": [],
    "feitos_completos": true
   },
@@ -1182,7 +1223,7 @@
    "posicao": 4,
    "nome": "Mariana Farias",
    "acumulados_28d": 416,
-   "experiencia": "Mag'o ⭐⭐⭐⭐, Soberano"
+   "experiencia": "Mag'o ⭐⭐⭐⭐⭐, Iniciante"
   },
   {
    "posicao": 5,
