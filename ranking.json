@@ -1,17 +1,17 @@
 {
- "atualizado_em": "2026-12-05T01:03:20",
- "atualizacao_texto": "5 de dezembro de 2026",
+ "atualizado_em": "2026-12-07T01:05:09",
+ "atualizacao_texto": "7 de dezembro de 2026",
  "meta": 17,
  "ciclo_numero": 2,
  "hiato": false,
- "dia_do_ciclo": 11,
+ "dia_do_ciclo": 13,
  "ciclo_inicio": "2026-11-25",
- "contagem_ate": "2026-12-04",
+ "contagem_ate": "2026-12-06",
  "ranking": [
   {
    "posicao": 1,
    "nome": "Luíza",
-   "pontos": 10,
+   "pontos": 12,
    "status": "Disputando",
    "experiencia": "Mag'o ⭐, Aprendiz",
    "acumulados_28d": 141,
@@ -55,6 +55,14 @@
     {
      "data": "2026-12-04",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-05",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-06",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
@@ -62,7 +70,7 @@
   {
    "posicao": 2,
    "nome": "Lisiane",
-   "pontos": 10,
+   "pontos": 11,
    "status": "Disputando",
    "experiencia": "Mag'o ⭐, Aprendiz",
    "acumulados_28d": 139,
@@ -106,6 +114,10 @@
     {
      "data": "2026-12-04",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-06",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
@@ -113,7 +125,7 @@
   {
    "posicao": 3,
    "nome": "Ana, AL",
-   "pontos": 8,
+   "pontos": 9,
    "status": "Disputando",
    "experiencia": "Mag'o HEXA, Elite",
    "acumulados_28d": 527,
@@ -149,12 +161,63 @@
     {
      "data": "2026-12-04",
      "fonte": "discord"
+    },
+    {
+     "data": "2026-12-05",
+     "fonte": "discord"
     }
    ],
    "feitos_completos": true
   },
   {
    "posicao": 4,
+   "nome": "Júlia E",
+   "pontos": 9,
+   "status": "Disputando",
+   "experiencia": "Mag'o, Herói",
+   "acumulados_28d": 81,
+   "feitos": [
+    {
+     "data": "2026-11-26",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-28",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-29",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-01",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-03",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-04",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-05",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-06",
+     "fonte": "whatsapp"
+    }
+   ],
+   "feitos_completos": true
+  },
+  {
+   "posicao": 5,
    "nome": "Ana Morais",
    "pontos": 7,
    "status": "Disputando",
@@ -193,7 +256,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 5,
+   "posicao": 6,
    "nome": "Mariana Farias",
    "pontos": 7,
    "status": "Disputando",
@@ -232,7 +295,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 6,
+   "posicao": 7,
    "nome": "Ciro Gontijo",
    "pontos": 7,
    "status": "Disputando",
@@ -261,45 +324,6 @@
     },
     {
      "data": "2026-12-02",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-04",
-     "fonte": "whatsapp"
-    }
-   ],
-   "feitos_completos": true
-  },
-  {
-   "posicao": 7,
-   "nome": "Júlia E",
-   "pontos": 7,
-   "status": "Disputando",
-   "experiencia": "Mag'o, Herói",
-   "acumulados_28d": 81,
-   "feitos": [
-    {
-     "data": "2026-11-26",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-30",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-01",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-03",
      "fonte": "whatsapp"
     },
     {
@@ -351,7 +375,7 @@
   {
    "posicao": 9,
    "nome": "Patrícia Madeira",
-   "pontos": 5,
+   "pontos": 6,
    "status": "Disputando",
    "experiencia": "Especialista",
    "acumulados_28d": 24,
@@ -374,6 +398,10 @@
     },
     {
      "data": "2026-12-02",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-06",
      "fonte": "whatsapp"
     }
    ],
