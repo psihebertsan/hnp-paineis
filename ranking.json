@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-12-09T01:02:10-03:00",
- "atualizacao_texto": "9 de dezembro de 2026",
+ "atualizado_em": "2026-12-10T01:01:28-03:00",
+ "atualizacao_texto": "10 de dezembro de 2026",
  "meta": 17,
  "ciclo_numero": 2,
  "hiato": false,
- "dia_do_ciclo": 14,
+ "dia_do_ciclo": 15,
  "ciclo_inicio": "2026-11-25",
- "contagem_ate": "2026-12-08",
+ "contagem_ate": "2026-12-09",
  "ranking": [
   {
    "posicao": 1,
@@ -141,7 +141,7 @@
   {
    "posicao": 3,
    "nome": "Júlia E",
-   "pontos": 10,
+   "pontos": 12,
    "status": "Disputando",
    "experiencia": "Mag'o, Veterano",
    "acumulados_28d": 81,
@@ -184,6 +184,14 @@
     },
     {
      "data": "2026-12-07",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-08",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-09",
      "fonte": "whatsapp"
     }
    ],
@@ -243,7 +251,7 @@
   {
    "posicao": 5,
    "nome": "Ciro Gontijo",
-   "pontos": 9,
+   "pontos": 10,
    "status": "Disputando",
    "experiencia": "Aprendiz",
    "acumulados_28d": 0,
@@ -283,12 +291,63 @@
     {
      "data": "2026-12-08",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-09",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
   },
   {
    "posicao": 6,
+   "nome": "Patrícia Madeira",
+   "pontos": 9,
+   "status": "Disputando",
+   "experiencia": "Especialista",
+   "acumulados_28d": 24,
+   "feitos": [
+    {
+     "data": "2026-11-26",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-27",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-28",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-06",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-07",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-08",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-09",
+     "fonte": "whatsapp"
+    }
+   ],
+   "feitos_completos": true
+  },
+  {
+   "posicao": 7,
    "nome": "Ana Morais",
    "pontos": 8,
    "status": "Disputando",
@@ -331,52 +390,9 @@
    "feitos_completos": true
   },
   {
-   "posicao": 7,
-   "nome": "Patrícia Madeira",
-   "pontos": 8,
-   "status": "Disputando",
-   "experiencia": "Especialista",
-   "acumulados_28d": 24,
-   "feitos": [
-    {
-     "data": "2026-11-26",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-28",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-11-30",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-06",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-07",
-     "fonte": "whatsapp"
-    },
-    {
-     "data": "2026-12-08",
-     "fonte": "whatsapp"
-    }
-   ],
-   "feitos_completos": true
-  },
-  {
    "posicao": 8,
    "nome": "Mariana Farias",
-   "pontos": 7,
+   "pontos": 8,
    "status": "Disputando",
    "experiencia": "Mag'o ⭐⭐⭐⭐⭐, Iniciante",
    "acumulados_28d": 416,
@@ -407,6 +423,10 @@
     },
     {
      "data": "2026-12-03",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-09",
      "fonte": "discord"
     }
    ],
