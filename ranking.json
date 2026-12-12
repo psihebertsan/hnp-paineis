@@ -1,18 +1,18 @@
 {
- "atualizado_em": "2026-12-11T01:06:03",
- "atualizacao_texto": "11 de dezembro de 2026",
+ "atualizado_em": "2026-12-12T01:02:22",
+ "atualizacao_texto": "12 de dezembro de 2026",
  "meta": 17,
  "ciclo_numero": 2,
  "hiato": false,
- "dia_do_ciclo": 16,
+ "dia_do_ciclo": 17,
  "ciclo_inicio": "2026-11-25",
- "contagem_ate": "2026-12-10",
+ "contagem_ate": "2026-12-11",
  "ranking": [
   {
    "posicao": 1,
-   "nome": "Luíza",
-   "pontos": 16,
-   "status": "Disputando",
+   "nome": "Luíza 🏆",
+   "pontos": 17,
+   "status": "Conquistei",
    "experiencia": "Mag'o ⭐, Herói",
    "acumulados_28d": 141,
    "feitos": [
@@ -78,6 +78,10 @@
     },
     {
      "data": "2026-12-10",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-11",
      "fonte": "whatsapp"
     }
    ],
@@ -153,7 +157,7 @@
   {
    "posicao": 3,
    "nome": "Júlia E",
-   "pontos": 13,
+   "pontos": 14,
    "status": "Disputando",
    "experiencia": "Mag'o, Veterano",
    "acumulados_28d": 81,
@@ -209,6 +213,10 @@
     {
      "data": "2026-12-10",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-11",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
@@ -216,7 +224,7 @@
   {
    "posicao": 4,
    "nome": "Ciro Gontijo",
-   "pontos": 11,
+   "pontos": 12,
    "status": "Disputando",
    "experiencia": "Aprendiz",
    "acumulados_28d": 0,
@@ -264,6 +272,10 @@
     {
      "data": "2026-12-10",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-11",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
@@ -271,7 +283,7 @@
   {
    "posicao": 5,
    "nome": "Ana, AL",
-   "pontos": 10,
+   "pontos": 11,
    "status": "Disputando",
    "experiencia": "Mag'o HEXA, Elite",
    "acumulados_28d": 527,
@@ -314,6 +326,10 @@
     },
     {
      "data": "2026-12-08",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-11",
      "fonte": "discord"
     }
    ],
@@ -459,7 +475,7 @@
   {
    "posicao": 9,
    "nome": "Luiz Gustavo",
-   "pontos": 7,
+   "pontos": 8,
    "status": "Disputando",
    "experiencia": "Veterano",
    "acumulados_28d": 15,
@@ -490,6 +506,10 @@
     },
     {
      "data": "2026-12-04",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-11",
      "fonte": "whatsapp"
     }
    ],
