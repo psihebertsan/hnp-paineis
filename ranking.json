@@ -1,19 +1,19 @@
 {
- "atualizado_em": "2026-12-14T01:30:00",
- "atualizacao_texto": "14 de dezembro de 2026",
+ "atualizado_em": "2026-12-15T01:30:00",
+ "atualizacao_texto": "15 de dezembro de 2026",
  "meta": 17,
  "ciclo_numero": 2,
  "hiato": false,
- "dia_do_ciclo": 19,
+ "dia_do_ciclo": 20,
  "ciclo_inicio": "2026-11-25",
- "contagem_ate": "2026-12-13",
+ "contagem_ate": "2026-12-14",
  "ranking": [
   {
    "posicao": 1,
    "nome": "Luíza 🏆",
-   "pontos": 19,
+   "pontos": 20,
    "status": "Conquistei",
-   "experiencia": "Mag'o ⭐, Herói",
+   "experiencia": "Mag'o ⭐, Veterano",
    "acumulados_28d": 141,
    "feitos": [
     {
@@ -91,6 +91,10 @@
     {
      "data": "2026-12-13",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-14",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
@@ -98,9 +102,9 @@
   {
    "posicao": 2,
    "nome": "Júlia E",
-   "pontos": 16,
-   "status": "Disputando",
-   "experiencia": "Mag'o, Veterano",
+   "pontos": 17,
+   "status": "Conquistei",
+   "experiencia": "Mag'o, Especialista",
    "acumulados_28d": 81,
    "feitos": [
     {
@@ -165,6 +169,10 @@
     },
     {
      "data": "2026-12-13",
+     "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-14",
      "fonte": "whatsapp"
     }
    ],
@@ -303,7 +311,7 @@
   {
    "posicao": 5,
    "nome": "Ciro Gontijo",
-   "pontos": 12,
+   "pontos": 13,
    "status": "Disputando",
    "experiencia": "Aprendiz",
    "acumulados_28d": 0,
@@ -355,6 +363,10 @@
     {
      "data": "2026-12-11",
      "fonte": "whatsapp"
+    },
+    {
+     "data": "2026-12-14",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
@@ -362,7 +374,7 @@
   {
    "posicao": 6,
    "nome": "Ana, AL",
-   "pontos": 12,
+   "pontos": 13,
    "status": "Disputando",
    "experiencia": "Mag'o HEXA, Lenda",
    "acumulados_28d": 527,
@@ -413,6 +425,10 @@
     },
     {
      "data": "2026-12-12",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-14",
      "fonte": "discord"
     }
    ],
@@ -467,6 +483,53 @@
   },
   {
    "posicao": 8,
+   "nome": "Mariana Farias",
+   "pontos": 9,
+   "status": "Disputando",
+   "experiencia": "Mag'o ⭐⭐⭐⭐⭐, Iniciante",
+   "acumulados_28d": 416,
+   "feitos": [
+    {
+     "data": "2026-11-25",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-11-27",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-11-29",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-11-30",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-01",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-02",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-03",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-09",
+     "fonte": "discord"
+    },
+    {
+     "data": "2026-12-14",
+     "fonte": "discord"
+    }
+   ],
+   "feitos_completos": true
+  },
+  {
+   "posicao": 9,
    "nome": "Ana Morais",
    "pontos": 8,
    "status": "Disputando",
@@ -509,50 +572,22 @@
    "feitos_completos": true
   },
   {
-   "posicao": 9,
-   "nome": "Mariana Farias",
-   "pontos": 8,
+   "posicao": 10,
+   "nome": "Mílton Bolini",
+   "pontos": 1,
    "status": "Disputando",
-   "experiencia": "Mag'o ⭐⭐⭐⭐⭐, Iniciante",
-   "acumulados_28d": 416,
+   "experiencia": "Iniciante",
+   "acumulados_28d": 0,
    "feitos": [
     {
-     "data": "2026-11-25",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-11-27",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-11-29",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-11-30",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-12-01",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-12-02",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-12-03",
-     "fonte": "discord"
-    },
-    {
-     "data": "2026-12-09",
-     "fonte": "discord"
+     "data": "2026-12-14",
+     "fonte": "whatsapp"
     }
    ],
    "feitos_completos": true
   },
   {
-   "posicao": 10,
+   "posicao": 11,
    "nome": "Amanda Ribeiro",
    "pontos": 0,
    "status": "Assistindo",
@@ -562,7 +597,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 11,
+   "posicao": 12,
    "nome": "Veu",
    "pontos": 0,
    "status": "Assistindo",
@@ -572,7 +607,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 12,
+   "posicao": 13,
    "nome": "Érika",
    "pontos": 0,
    "status": "Assistindo",
@@ -582,7 +617,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 13,
+   "posicao": 14,
    "nome": "Adna",
    "pontos": 0,
    "status": "Assistindo",
@@ -592,7 +627,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "nome": "Cíntia Bispo",
    "pontos": 0,
    "status": "Assistindo",
@@ -602,7 +637,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 15,
+   "posicao": 16,
    "nome": "Carol Azenha",
    "pontos": 0,
    "status": "Assistindo",
@@ -612,7 +647,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 16,
+   "posicao": 17,
    "nome": "Hebert",
    "pontos": 0,
    "status": "Disputando",
@@ -622,7 +657,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 17,
+   "posicao": 18,
    "nome": "Larissa Mattos",
    "pontos": 0,
    "status": "Disputando",
@@ -632,7 +667,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 18,
+   "posicao": 19,
    "nome": "Taciane",
    "pontos": 0,
    "status": "Assistindo",
@@ -642,7 +677,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 19,
+   "posicao": 20,
    "nome": "Águeda",
    "pontos": 0,
    "status": "Assistindo",
@@ -652,7 +687,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 20,
+   "posicao": 21,
    "nome": "Alicia Gomes",
    "pontos": 0,
    "status": "Assistindo",
@@ -662,7 +697,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 21,
+   "posicao": 22,
    "nome": "Alinik",
    "pontos": 0,
    "status": "Assistindo",
@@ -672,7 +707,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 22,
+   "posicao": 23,
    "nome": "Amanda Araújo",
    "pontos": 0,
    "status": "Assistindo",
@@ -682,7 +717,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 23,
+   "posicao": 24,
    "nome": "Ana Paula",
    "pontos": 0,
    "status": "Assistindo",
@@ -692,7 +727,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 24,
+   "posicao": 25,
    "nome": "Ana, RS",
    "pontos": 0,
    "status": "Assistindo",
@@ -702,7 +737,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 25,
+   "posicao": 26,
    "nome": "Andreza Rodrigues",
    "pontos": 0,
    "status": "Assistindo",
@@ -712,7 +747,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 26,
+   "posicao": 27,
    "nome": "Angélica",
    "pontos": 0,
    "status": "Assistindo",
@@ -722,7 +757,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 27,
+   "posicao": 28,
    "nome": "Ariane",
    "pontos": 0,
    "status": "Assistindo",
@@ -732,7 +767,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 28,
+   "posicao": 29,
    "nome": "Bárbara",
    "pontos": 0,
    "status": "Assistindo",
@@ -742,7 +777,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 29,
+   "posicao": 30,
    "nome": "Brenda",
    "pontos": 0,
    "status": "Assistindo",
@@ -752,7 +787,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 30,
+   "posicao": 31,
    "nome": "Bruna",
    "pontos": 0,
    "status": "Assistindo",
@@ -762,7 +797,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 31,
+   "posicao": 32,
    "nome": "Bruna/PE",
    "pontos": 0,
    "status": "Assistindo",
@@ -772,7 +807,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 32,
+   "posicao": 33,
    "nome": "Camila",
    "pontos": 0,
    "status": "Assistindo",
@@ -782,7 +817,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 33,
+   "posicao": 34,
    "nome": "Camila Faria",
    "pontos": 0,
    "status": "Assistindo",
@@ -792,7 +827,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 34,
+   "posicao": 35,
    "nome": "Camila Rodrigues",
    "pontos": 0,
    "status": "Assistindo",
@@ -802,7 +837,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 35,
+   "posicao": 36,
    "nome": "Carla",
    "pontos": 0,
    "status": "Assistindo",
@@ -812,7 +847,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 36,
+   "posicao": 37,
    "nome": "Carlos",
    "pontos": 0,
    "status": "Assistindo",
@@ -822,7 +857,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 37,
+   "posicao": 38,
    "nome": "Carolina A",
    "pontos": 0,
    "status": "Assistindo",
@@ -832,7 +867,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 38,
+   "posicao": 39,
    "nome": "Cinthia Lara",
    "pontos": 0,
    "status": "Assistindo",
@@ -842,7 +877,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 39,
+   "posicao": 40,
    "nome": "Cintia Botelho",
    "pontos": 0,
    "status": "Assistindo",
@@ -852,7 +887,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 40,
+   "posicao": 41,
    "nome": "Clara Mlsa",
    "pontos": 0,
    "status": "Assistindo",
@@ -862,7 +897,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 41,
+   "posicao": 42,
    "nome": "Cristiane Gonçalves",
    "pontos": 0,
    "status": "Assistindo",
@@ -872,7 +907,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 42,
+   "posicao": 43,
    "nome": "Crys",
    "pontos": 0,
    "status": "Assistindo",
@@ -882,7 +917,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 43,
+   "posicao": 44,
    "nome": "Dani",
    "pontos": 0,
    "status": "Assistindo",
@@ -892,7 +927,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 44,
+   "posicao": 45,
    "nome": "Daniel",
    "pontos": 0,
    "status": "Assistindo",
@@ -902,7 +937,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 45,
+   "posicao": 46,
    "nome": "Daniel Almeida",
    "pontos": 0,
    "status": "Assistindo",
@@ -912,7 +947,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 46,
+   "posicao": 47,
    "nome": "Daniele da Silva Goncalves",
    "pontos": 0,
    "status": "Assistindo",
@@ -922,7 +957,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 47,
+   "posicao": 48,
    "nome": "Dayane Matos",
    "pontos": 0,
    "status": "Assistindo",
@@ -932,7 +967,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 48,
+   "posicao": 49,
    "nome": "Denise",
    "pontos": 0,
    "status": "Assistindo",
@@ -942,7 +977,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 49,
+   "posicao": 50,
    "nome": "Diana",
    "pontos": 0,
    "status": "Assistindo",
@@ -952,7 +987,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 50,
+   "posicao": 51,
    "nome": "Domingos",
    "pontos": 0,
    "status": "Assistindo",
@@ -962,7 +997,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 51,
+   "posicao": 52,
    "nome": "Elaine",
    "pontos": 0,
    "status": "Disputando",
@@ -972,7 +1007,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 52,
+   "posicao": 53,
    "nome": "Eliane Carvalho",
    "pontos": 0,
    "status": "Assistindo",
@@ -982,7 +1017,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 53,
+   "posicao": 54,
    "nome": "Emmily",
    "pontos": 0,
    "status": "Assistindo",
@@ -992,7 +1027,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 54,
+   "posicao": 55,
    "nome": "Felipe",
    "pontos": 0,
    "status": "Assistindo",
@@ -1002,7 +1037,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 55,
+   "posicao": 56,
    "nome": "Felipe Assunção",
    "pontos": 0,
    "status": "Assistindo",
@@ -1012,7 +1047,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 56,
+   "posicao": 57,
    "nome": "Fernanda",
    "pontos": 0,
    "status": "Assistindo",
@@ -1022,7 +1057,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 57,
+   "posicao": 58,
    "nome": "Fran",
    "pontos": 0,
    "status": "Assistindo",
@@ -1032,7 +1067,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 58,
+   "posicao": 59,
    "nome": "Franci",
    "pontos": 0,
    "status": "Assistindo",
@@ -1042,7 +1077,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 59,
+   "posicao": 60,
    "nome": "Gabriela dos Santos",
    "pontos": 0,
    "status": "Assistindo",
@@ -1052,7 +1087,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 60,
+   "posicao": 61,
    "nome": "Giovanna",
    "pontos": 0,
    "status": "Assistindo",
@@ -1062,7 +1097,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 61,
+   "posicao": 62,
    "nome": "Gisele",
    "pontos": 0,
    "status": "Assistindo",
@@ -1072,7 +1107,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 62,
+   "posicao": 63,
    "nome": "Hai",
    "pontos": 0,
    "status": "Assistindo",
@@ -1082,7 +1117,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 63,
+   "posicao": 64,
    "nome": "Isabela",
    "pontos": 0,
    "status": "Assistindo",
@@ -1092,7 +1127,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 64,
+   "posicao": 65,
    "nome": "Jacke",
    "pontos": 0,
    "status": "Assistindo",
@@ -1102,7 +1137,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 65,
+   "posicao": 66,
    "nome": "Joy",
    "pontos": 0,
    "status": "Assistindo",
@@ -1112,7 +1147,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 66,
+   "posicao": 67,
    "nome": "Júlia Stange",
    "pontos": 0,
    "status": "Assistindo",
@@ -1122,7 +1157,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 67,
+   "posicao": 68,
    "nome": "Juliana",
    "pontos": 0,
    "status": "Assistindo",
@@ -1132,7 +1167,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 68,
+   "posicao": 69,
    "nome": "Karol",
    "pontos": 0,
    "status": "Assistindo",
@@ -1142,7 +1177,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 69,
+   "posicao": 70,
    "nome": "Larissa Schulz",
    "pontos": 0,
    "status": "Assistindo",
@@ -1152,7 +1187,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 70,
+   "posicao": 71,
    "nome": "Letícia",
    "pontos": 0,
    "status": "Assistindo",
@@ -1162,7 +1197,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 71,
+   "posicao": 72,
    "nome": "Letícia Yonekura",
    "pontos": 0,
    "status": "Assistindo",
@@ -1172,7 +1207,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 72,
+   "posicao": 73,
    "nome": "Lícia",
    "pontos": 0,
    "status": "Assistindo",
@@ -1182,7 +1217,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 73,
+   "posicao": 74,
    "nome": "Lívia",
    "pontos": 0,
    "status": "Assistindo",
@@ -1192,7 +1227,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 74,
+   "posicao": 75,
    "nome": "Luís",
    "pontos": 0,
    "status": "Assistindo",
@@ -1202,7 +1237,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 75,
+   "posicao": 76,
    "nome": "Maíra",
    "pontos": 0,
    "status": "Assistindo",
@@ -1212,7 +1247,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 76,
+   "posicao": 77,
    "nome": "Mariana Cordeiro",
    "pontos": 0,
    "status": "Assistindo",
@@ -1222,7 +1257,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 77,
+   "posicao": 78,
    "nome": "Mariana Pacheco",
    "pontos": 0,
    "status": "Assistindo",
@@ -1232,7 +1267,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 78,
+   "posicao": 79,
    "nome": "Mariana Patrocínio",
    "pontos": 0,
    "status": "Assistindo",
@@ -1242,7 +1277,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 79,
+   "posicao": 80,
    "nome": "Michelle",
    "pontos": 0,
    "status": "Assistindo",
@@ -1252,7 +1287,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 80,
+   "posicao": 81,
    "nome": "Mirela",
    "pontos": 0,
    "status": "Assistindo",
@@ -1262,7 +1297,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 81,
+   "posicao": 82,
    "nome": "Nat Pantaleão",
    "pontos": 0,
    "status": "Assistindo",
@@ -1272,7 +1307,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 82,
+   "posicao": 83,
    "nome": "Natália",
    "pontos": 0,
    "status": "Assistindo",
@@ -1282,7 +1317,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 83,
+   "posicao": 84,
    "nome": "Nayra",
    "pontos": 0,
    "status": "Assistindo",
@@ -1292,7 +1327,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 84,
+   "posicao": 85,
    "nome": "Neftali",
    "pontos": 0,
    "status": "Assistindo",
@@ -1302,7 +1337,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 85,
+   "posicao": 86,
    "nome": "Nícia",
    "pontos": 0,
    "status": "Assistindo",
@@ -1312,7 +1347,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 86,
+   "posicao": 87,
    "nome": "Paola",
    "pontos": 0,
    "status": "Assistindo",
@@ -1322,7 +1357,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 87,
+   "posicao": 88,
    "nome": "Patrícia",
    "pontos": 0,
    "status": "Assistindo",
@@ -1332,7 +1367,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 88,
+   "posicao": 89,
    "nome": "Rafael",
    "pontos": 0,
    "status": "Assistindo",
@@ -1342,7 +1377,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 89,
+   "posicao": 90,
    "nome": "Rafael Eduardo",
    "pontos": 0,
    "status": "Assistindo",
@@ -1352,7 +1387,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 90,
+   "posicao": 91,
    "nome": "Raíssa",
    "pontos": 0,
    "status": "Assistindo",
@@ -1362,7 +1397,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 91,
+   "posicao": 92,
    "nome": "Raíssa G",
    "pontos": 0,
    "status": "Assistindo",
@@ -1372,7 +1407,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 92,
+   "posicao": 93,
    "nome": "Raíssa Sena",
    "pontos": 0,
    "status": "Assistindo",
@@ -1382,7 +1417,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 93,
+   "posicao": 94,
    "nome": "Rodrigo",
    "pontos": 0,
    "status": "Assistindo",
@@ -1392,7 +1427,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 94,
+   "posicao": 95,
    "nome": "Samira",
    "pontos": 0,
    "status": "Assistindo",
@@ -1402,7 +1437,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 95,
+   "posicao": 96,
    "nome": "Sanny",
    "pontos": 0,
    "status": "Assistindo",
@@ -1412,7 +1447,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 96,
+   "posicao": 97,
    "nome": "Simone Ribeiro",
    "pontos": 0,
    "status": "Assistindo",
@@ -1422,7 +1457,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 97,
+   "posicao": 98,
    "nome": "Sylas",
    "pontos": 0,
    "status": "Assistindo",
@@ -1432,7 +1467,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 98,
+   "posicao": 99,
    "nome": "Thainá",
    "pontos": 0,
    "status": "Assistindo",
@@ -1442,7 +1477,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 99,
+   "posicao": 100,
    "nome": "Vanessa",
    "pontos": 0,
    "status": "Assistindo",
@@ -1452,7 +1487,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 100,
+   "posicao": 101,
    "nome": "Wanessa",
    "pontos": 0,
    "status": "Assistindo",
@@ -1462,7 +1497,7 @@
    "feitos_completos": true
   },
   {
-   "posicao": 101,
+   "posicao": 102,
    "nome": "Yasmin",
    "pontos": 0,
    "status": "Assistindo",
@@ -1472,20 +1507,10 @@
    "feitos_completos": true
   },
   {
-   "posicao": 102,
+   "posicao": 103,
    "nome": "Zabelle Cabral",
    "pontos": 0,
    "status": "Assistindo",
-   "experiencia": "Iniciante",
-   "acumulados_28d": 0,
-   "feitos": [],
-   "feitos_completos": true
-  },
-  {
-   "posicao": 103,
-   "nome": "Mílton Bolini",
-   "pontos": 0,
-   "status": "Disputando",
    "experiencia": "Iniciante",
    "acumulados_28d": 0,
    "feitos": [],
